@@ -10,7 +10,7 @@
   </array>
   <key>StartCalendarInterval</key>
   <dict>
-    <key>Hour</key><integer>3</integer>
+    <key>Hour</key><integer>9</integer>
     <key>Minute</key><integer>5</integer>
   </dict>
   <key>StandardOutPath</key><string>/tmp/sort_downloads.out</string>

@@ -33,7 +33,7 @@ Name collisions are handled by appending ` (2)`, ` (3)`, …
    cp scripts/sort_downloads.py ~/DownloadsSorter/scripts/
    chmod +x ~/DownloadsSorter/scripts/sort_downloads.py
    ```
-2. Install LaunchAgent (runs daily at 03:05):
+2. Install LaunchAgent (runs daily at 09:05):
    ```bash
    sed "s|/Users/USERNAME|$HOME|g" launchd/com.user.sortdownloads.plist >      ~/Library/LaunchAgents/com.user.sortdownloads.plist
    launchctl load ~/Library/LaunchAgents/com.user.sortdownloads.plist
